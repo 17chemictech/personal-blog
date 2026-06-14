@@ -6,3 +6,8 @@ node_modules/
 !.env.example
 preview.log
 preview.err.log
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
